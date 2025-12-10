@@ -1,38 +1,54 @@
 # ---------------------------
-#  Ignore DATASET FOLDER
+#  DATASET (do not upload)
 # ---------------------------
-dataset/test
-dataset/train
-dataset/valid
+dataset/train/
+dataset/valid/
+dataset/test/
 
-# YOLO training artifacts
+# ---------------------------
+#  YOLO training artifacts
+# ---------------------------
 runs/
 runs/*
 
-# Temporary files
+# ---------------------------
+#  Temporary & cache files
+# ---------------------------
 tmp/
 tmp/*
 *.json
 *.cache
 
-# model weights (optional)
-# Remove this if you WANT to push weights
+# ---------------------------
+#  Model Weights
+#  (Remove the lines below if you want to push weights)
+# ---------------------------
 weights/
 weights/*
 
-# Python
+# ---------------------------
+#  Python Bytecode
+# ---------------------------
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
-# Environment
+# ---------------------------
+#  Virtual Environments
+# ---------------------------
 .env
 .venv/
 venv/
 
-# OS files
+# ---------------------------
+#  OS-generated files
+# ---------------------------
 .DS_Store
 Thumbs.db
 
-# Uploaded images during testing
+# ---------------------------
+#  Flask Static Uploads
+# ---------------------------
 static/uploads/
-static/results/
+static/uploads/*
